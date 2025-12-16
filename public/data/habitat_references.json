@@ -1,0 +1,62 @@
+[
+ {
+   "HABITAT": "Salt Marsh",
+   "PERIOD": "Most recent",
+   "YEAR": "2005",
+   "WEBSITE": "https://www.mass.gov/info-details/massgis-data-massdep-wetlands-2005"
+ },
+ {
+   "HABITAT": "Salt Marsh",
+   "PERIOD": "Historic",
+   "YEAR": "1990-2000",
+   "WEBSITE": "https://www.mass.gov/info-details/massgis-data-massdep-wetlands-original-112000"
+ },
+ {
+   "HABITAT": "Tidal Flats",
+   "PERIOD": "Most recent",
+   "YEAR": "2005",
+   "WEBSITE": "https://www.mass.gov/info-details/massgis-data-massdep-wetlands-2005"
+ },
+ {
+   "HABITAT": "Tidal Flats",
+   "PERIOD": "Historic",
+   "YEAR": "1990-2000",
+   "WEBSITE": "https://www.mass.gov/info-details/massgis-data-massdep-wetlands-original-112000"
+ },
+ {
+   "HABITAT": "Eelgrass",
+   "PERIOD": "Most recent",
+   "YEAR": "2015-2017",
+   "WEBSITE": "https://www.mass.gov/info-details/massgis-data-massdep-eelgrass-2015-2017"
+ },
+ {
+   "HABITAT": "Eelgrass",
+   "PERIOD": "Historic",
+   "YEAR": "2010-2013",
+   "WEBSITE": "https://www.mass.gov/info-details/massgis-data-massdep-eelgrass-2010-2013"
+ },
+ {
+   "HABITAT": "Eelgrass",
+   "PERIOD": "Historic",
+   "YEAR": "2006-2007",
+   "WEBSITE": "https://www.mass.gov/info-details/massgis-data-massdep-eelgrass-20067"
+ },
+ {
+   "HABITAT": "Eelgrass",
+   "PERIOD": "Historic",
+   "YEAR": "2001",
+   "WEBSITE": "https://www.mass.gov/info-details/massgis-data-massdep-eelgrass-2001"
+ },
+ {
+   "HABITAT": "Eelgrass",
+   "PERIOD": "Historic",
+   "YEAR": "1995",
+   "WEBSITE": "https://www.mass.gov/info-details/massgis-data-massdep-eelgrass-1995"
+ },
+ {
+   "HABITAT": "Diadromous Fish",
+   "PERIOD": "Most recent",
+   "YEAR": "2023",
+   "WEBSITE": "https://www.mass.gov/info-details/massgis-data-diadromous-fish"
+ }
+]
