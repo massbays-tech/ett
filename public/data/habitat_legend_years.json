@@ -1,0 +1,42 @@
+[
+ {
+   "HABITAT": "eelgrass",
+   "PERIOD": "current",
+   "YEAR": "2015-2017"
+ },
+ {
+   "HABITAT": "eelgrass",
+   "PERIOD": "historic",
+   "YEAR": "1995"
+ },
+ {
+   "HABITAT": "salt marsh",
+   "PERIOD": "current",
+   "YEAR": "2005"
+ },
+ {
+   "HABITAT": "salt marsh",
+   "PERIOD": "historic",
+   "YEAR": "1990-2000"
+ },
+ {
+   "HABITAT": "tidal flats",
+   "PERIOD": "current",
+   "YEAR": "2005"
+ },
+ {
+   "HABITAT": "tidal flats",
+   "PERIOD": "historic",
+   "YEAR": "1990-2000"
+ },
+ {
+   "HABITAT": "diadromous fish",
+   "PERIOD": "current",
+   "YEAR": "2023"
+ },
+ {
+   "HABITAT": "diadromous fish",
+   "PERIOD": "historic",
+   "YEAR": "2023"
+ }
+]
